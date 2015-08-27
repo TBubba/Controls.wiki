@@ -2,7 +2,7 @@
 A Control Binding is essentially a named control pointer. This is what some people would probably call a *key binding*.
 
 ###Attributes###
-The attributes of each control binding is split up into multiple (global) ds_lists. They are all named "controls_cb_" followed by the attribute name. For example, the attribute "name" is stored in "controls_cb_name".
+The attributes of each control binding is split up into multiple (global) ds_lists. They are all named ```controls_cb_``` followed by the attribute name. For example, the attribute *name* is stored in ```controls_cb_name```.
 
 | Attribute Name | Data Type | Description  |
 | :------------- |:--------- | :----------- |
