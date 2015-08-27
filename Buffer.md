@@ -9,4 +9,4 @@ The buffer is mostly working under the hood, the only interaction the user shoul
 **Note:** This function is recommended to be called once at the beginning of every step (or at least before checking any controls).
 
 ###Keep in mind###
-Controls without official support for pressed and released <ins>can not</ins> be pressed and released at the same time. This is currently the case for all controls in the buffer.
+Controls without official support for pressed and released <ins>can not</ins> be both at the same time. This is currently the case for all controls in the buffer.
