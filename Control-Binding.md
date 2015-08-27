@@ -1,5 +1,5 @@
 #Control Binding#
-Control Bindings are what stores *control bindings* (keyboard key, mouse button etc.). These are essentially *key bindings*, but since they are not restricted to keys I chose to call them something else.
+A Control Binding is essentially a named control pointer. This is what some people would probably call a *key binding*.
 
 ###Attributes###
 The attributes of each control binding is split up into multiple (global) ds_lists. They are all named "controls_cb_" followed by the attribute name. For example, the attribute "name" is stored in "controls_cb_name".
@@ -13,8 +13,11 @@ The attributes of each control binding is split up into multiple (global) ds_lis
 They also have a unique id each (which is their list index). This is not a reliable way to track them though, since it might change whenever another binding is removed or inserted.
 
 ###Functions###
+
+**Contructor** - Creates new instance  
 ```controls_create(name, control) -> id // Creates a control binding and returns it's id (or index)```
 
+**Check** - Checks bound control  
 ```controls_check(id) -> down // If control binding with given id is held down (and returns the result)```
 
 ```controls_check_name(name) -> down // If control binding with given name is held down```
@@ -27,8 +30,7 @@ They also have a unique id each (which is their list index). This is not a relia
 
 ```controls_check_released_name(name) -> released // If control binding with given name is released```
 
-```controls_find_id(name) -> id // Find control binding with given name and return it's id```
-
+**Get** - Gets attribute(s)  
 ```controls_get_name(id) -> name // Get and return name of control binding with given id```
 
 ```controls_get_type(id) -> type // Get and return control type of control binding with given id```
@@ -37,6 +39,10 @@ They also have a unique id each (which is their list index). This is not a relia
 
 ```controls_get_control_name(id) -> name // Get and return name of control from control binding with given id```
 
+**Set** - Sets attribute(s)  
 ```controls_set_name(id, name) // Set name of control binding with given id```
 
 ```controls_set_name(id, control) // Set control (and control type) of control binding with given id```
+
+**Find**- Searches for control binding  
+```controls_find_id(name) -> id // Find control binding with given name and return it's id```
