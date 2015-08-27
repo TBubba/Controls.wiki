@@ -13,45 +13,30 @@ The attributes of each ControlBinding is split up into multiple (global) ds_list
 They also have a unique id each (which is their list index). This is not a reliable way to track them though, since it might change whenever another binding is removed or inserted.
 
 ###Functions###
-```
-    controls_create(name, control) -> id // Creates a ControlBinding and returns it's id (or index)
-```
-```
-    controls_check(id) -> down // If ControlBinding with given id is held down (and returns the result)
-```
-```
-    controls_check_name(name) -> down // If ControlBinding with given name is held down
-```
-```
-    controls_check_pressed(id) -> pressed // If ControlBinding with given id is pressed
-```
-```
-    controls_check_pressed_name(name) -> pressed // If ControlBinding with given name is pressed
-```
-```
-    controls_check_released(id) -> released // If ControlBinding with given id is released
-```
-```
-    controls_check_released_name(name) -> released // If ControlBinding with given name is released
-```
-```
-    controls_find_id(name) -> id // Find ControlBinding with given name and return it's id
-```
-```
-    controls_get_name(id) -> name // Get and return name of ControlBinding with given id
-```
-```
-    controls_get_type(id) -> type // Get and return type of ControlBinding with given id
-```
-```
-    controls_get_control(id) -> control// Get and return control of ControlBinding with given id
-```
-```
-    controls_get_control_name(id) -> name // Get and return name of control from ControlBinding with given id
-```
-```
-    controls_set_name(id, name) // Set name of ControlBinding with given id
-```
-```
-    controls_set_name(id, control) // Set control (and type) of ControlBinding with given id
-```
+```controls_create(name, control) -> id // Creates a ControlBinding and returns it's id (or index)```
+
+```controls_check(id) -> down // If ControlBinding with given id is held down (and returns the result)```
+
+```controls_check_name(name) -> down // If ControlBinding with given name is held down```
+
+```controls_check_pressed(id) -> pressed // If ControlBinding with given id is pressed```
+
+```controls_check_pressed_name(name) -> pressed // If ControlBinding with given name is pressed```
+
+```controls_check_released(id) -> released // If ControlBinding with given id is released```
+
+```controls_check_released_name(name) -> released // If ControlBinding with given name is released```
+
+```controls_find_id(name) -> id // Find ControlBinding with given name and return it's id```
+
+```controls_get_name(id) -> name // Get and return name of ControlBinding with given id```
+
+```controls_get_type(id) -> type // Get and return type of ControlBinding with given id```
+
+```controls_get_control(id) -> control// Get and return control of ControlBinding with given id```
+
+```controls_get_control_name(id) -> name // Get and return name of control from ControlBinding with given id```
+
+```controls_set_name(id, name) // Set name of ControlBinding with given id```
+
+```controls_set_name(id, control) // Set control (and type) of ControlBinding with given id```
